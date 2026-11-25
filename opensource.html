@@ -10,7 +10,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
         rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261106" />
+    <link rel="stylesheet" href="styles.css?v=20261126" />
 </head>
 
 <body data-theme="dark">
@@ -56,6 +56,40 @@
                         <div class="project-index">01</div>
                         <div class="project-info">
                             <div class="project-title-row">
+                                <h3>simdjson — <code>default_if_missing()</code> for optional fields</h3>
+                                <div class="project-links">
+                                    <a class="project-github" href="https://github.com/simdjson/simdjson/pull/3074"
+                                        target="_blank" rel="noopener"
+                                        aria-label="Pull request #3074 on simdjson/simdjson">
+                                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                                            <path
+                                                d="M12 .5a12 12 0 0 0-3.79 23.38c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.39-1.32-1.76-1.32-1.76-1.08-.74.08-.72.08-.72 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.78 1.29 3.46.99.11-.77.42-1.29.76-1.59-2.67-.31-5.47-1.34-5.47-5.96 0-1.32.47-2.4 1.23-3.25-.12-.3-.53-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.36 11.36 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.88.12 3.18.77.85 1.23 1.93 1.23 3.25 0 4.63-2.81 5.64-5.49 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z" />
+                                        </svg>
+                                    </a>
+                                    <a class="project-demo" href="https://github.com/simdjson/simdjson/pull/3074"
+                                        target="_blank" rel="noopener">PR #3074</a>
+                                    <a class="project-demo" href="https://github.com/simdjson/simdjson/issues/1230"
+                                        target="_blank" rel="noopener">Issue #1230</a>
+                                </div>
+                            </div>
+                            <p>Reading an optional field with simdjson meant handling the <code>NO_SUCH_FIELD</code>
+                                error by hand. This PR adds <code>simdjson_result&lt;T&gt;::default_if_missing(value)</code>,
+                                which returns the given default when a key is missing while still reporting every other
+                                error, such as a wrong type or malformed JSON. It works with both the On-Demand and DOM
+                                APIs, and ships with tests and documentation.</p>
+                        </div>
+                        <div class="project-meta">
+                            <span>C++</span>
+                            <span>JSON</span>
+                            <span>Performance</span>
+                            <span class="project-status">Merged</span>
+                        </div>
+                    </article>
+
+                    <article class="project-list-item">
+                        <div class="project-index">02</div>
+                        <div class="project-info">
+                            <div class="project-title-row">
                                 <h3>Microsoft PowerToys — Awake tray time shortcuts</h3>
                                 <div class="project-links">
                                     <a class="project-github" href="https://github.com/microsoft/PowerToys/pull/51870"
@@ -91,7 +125,7 @@
         <footer>© 2026 Aryan Kumar · IIT Gandhinagar</footer>
     </div>
 
-    <script src="script.js?v=20261106"></script>
+    <script src="script.js?v=20261126"></script>
 </body>
 
 </html>

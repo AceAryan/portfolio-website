@@ -61,9 +61,10 @@ const applyProjectFilters = () => {
 
     projectItems.forEach((item) => {
         const categories = item.dataset.category ? item.dataset.category.split(' ') : [];
-        const isOngoing = item.dataset.status === 'ongoing';
+        const status = item.dataset.status || '';
+        const isStatusFilter = activeProjectFilter === 'ongoing' || activeProjectFilter === 'paused';
         const matchesFilter = activeProjectFilter === 'all'
-            || (activeProjectFilter === 'ongoing' ? isOngoing : categories.includes(activeProjectFilter));
+            || (isStatusFilter ? status === activeProjectFilter : categories.includes(activeProjectFilter));
 
         item.hidden = !matchesFilter;
         item.classList.toggle('is-hidden', !matchesFilter);
