@@ -752,6 +752,14 @@ body[data-theme='light'] .project-toolbar.is-overlap {
     display: block;
 }
 
+.project-youtube:hover {
+    color: #ff0033;
+}
+
+.project-youtube svg {
+    width: 18px;
+}
+
 .project-demo {
     display: inline-flex;
     align-items: center;
