@@ -776,6 +776,12 @@ body[data-theme='light'] .project-toolbar.is-overlap {
     transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
+body[data-theme='light'] .project-demo {
+    border-color: rgba(29, 91, 216, 0.35);
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
 .project-demo:hover {
     opacity: 1;
     transform: translateY(-1px);
